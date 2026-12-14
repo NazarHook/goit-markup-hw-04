@@ -48,7 +48,7 @@
 .nav-link::after {
   content: '';
   position: absolute;
-  bottom: -1px;
+  bottom: 0;
   left: 0;
   width: 100%;
   height: 4px;
@@ -59,7 +59,7 @@
 }
 
 .nav-link.current {
-  color: var(--color-accent);
+  color: var(--color-accent-hover);
 }
 
 .nav-link.current::after {

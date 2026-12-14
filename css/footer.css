@@ -6,6 +6,7 @@
 
 .footer-container {
   display: flex;
+  align-items: flex-start;
 }
 
 .footer-brand {
@@ -34,4 +35,34 @@
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: 0.02em;
+}
+
+.footer-social-list {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social-item {
+  width: 40px;
+  height: 40px;
+}
+
+.footer-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  transition: background-color var(--transition-duration) var(--timing-function);
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: #31d0aa;
+}
+
+.footer-social-icon {
+  fill: var(--color-light);
 }
